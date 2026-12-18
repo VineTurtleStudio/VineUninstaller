@@ -12,7 +12,7 @@
   "app": {
     "windows": [
       {
-        "title": "VinePalma 卸载器",
+        "title": "VineUninstaller",
         "width": 980,
         "height": 680,
         "minWidth": 720,
