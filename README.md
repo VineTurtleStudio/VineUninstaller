@@ -4,19 +4,9 @@
 
 # VineUninstaller
 
-Linux 桌面应用的卸载与残留清理工具，把散落在各包管理器里的软件收进同一张清单
-
-`本地工具` · `现役` · `Tauri 2 + React`
-
-</div>
-
----
-
-<div align="center">
-
-# VineUninstaller
-
 **Linux 桌面应用的卸载与残留清理工具**
+
+`本地工具` · `现役` · `Tauri 2 + Rust`
 
 <a href="#-简体中文">简体中文</a> ·
 <a href="#-繁體中文">繁體中文</a> ·
